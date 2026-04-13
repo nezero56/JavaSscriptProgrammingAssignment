@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>JavaScript Assignment</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 700px; margin: 30px auto; padding: 0 20px; }
+    section { border: 1px solid #ccc; border-radius: 8px; padding: 16px; margin-bottom: 20px; }
+    h2 { margin-top: 0; }
+    input, textarea { display: block; margin: 6px 0; padding: 6px; width: 100%; box-sizing: border-box; }
+    button { padding: 8px 16px; cursor: pointer; margin-top: 6px; }
+    #result, #quizResult, #greetResult { margin-top: 8px; font-weight: bold; }
+  </style>
+</head>
+<body>
+
+  <!-- Task 1: Contact Form Validation -->
+  <section>
+    <h2>Task 1 – Contact Form Validation</h2>
+    <input type="text" id="name" placeholder="Your name" />
+    <input type="text" id="email" placeholder="Your email" />
+    <textarea id="message" placeholder="Your message (min 10 chars)"></textarea>
+    <button onclick="validateForm()">Submit</button>
+    <p id="formResult"></p>
+  </section>
+
+  <!-- Task 2: Dynamic Product List -->
+  <section>
+    <h2>Task 2 – Dynamic Product List</h2>
+    <button onclick="displayProducts()">Show Products</button>
+    <ul id="productList"></ul>
+  </section>
+
+  <!-- Task 3: Price Calculator -->
+  <section>
+    <h2>Task 3 – Price Calculator</h2>
+    <input type="number" id="price" placeholder="Price per item" />
+    <input type="number" id="quantity" placeholder="Quantity" />
+    <button onclick="showTotal()">Calculate Total</button>
+    <p id="totalResult"></p>
+  </section>
+
+  <!-- Task 4: Theme Toggle -->
+  <section>
+    <h2>Task 4 – Theme Toggle</h2>
+    <button onclick="toggleTheme()">Toggle Theme</button>
+  </section>
+
+  <!-- Task 5: Simple Quiz -->
+  <section>
+    <h2>Task 5 – Simple Quiz</h2>
+    <p>What is the capital of France?</p>
+    <label><input type="radio" name="quiz" value="London" /> London</label><br/>
+    <label><input type="radio" name="quiz" value="Paris" /> Paris</label><br/>
+    <label><input type="radio" name="quiz" value="Berlin" /> Berlin</label><br/>
+    <button onclick="checkAnswer()">Submit Answer</button>
+    <p id="quizResult"></p>
+  </section>
+
+  <!-- Task 6: Loop Display -->
+  <section>
+    <h2>Task 6 – Loop Display (1 to 10)</h2>
+    <button onclick="displayNumbers()">Show Numbers</button>
+    <ul id="numberList"></ul>
+  </section>
+
+  <!-- Task 7: User Greeting -->
+  <section>
+    <h2>Task 7 – User Greeting</h2>
+    <input type="number" id="hour" placeholder="Enter hour (0–23)" min="0" max="23" />
+    <button onclick="showGreeting()">Greet</button>
+    <p id="greetResult"></p>
+  </section>
+
+  <!-- Task 8: Filter Items -->
+  <section>
+    <h2>Task 8 – Filter Items by Price</h2>
+    <input type="number" id="minPrice" placeholder="Minimum price" />
+    <button onclick="filterItems()">Filter</button>
+    <ul id="filteredList"></ul>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
